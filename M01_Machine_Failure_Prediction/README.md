@@ -6,7 +6,7 @@ In manufacturing industries, unexpected machine failures can interrupt productio
 
 Traditional maintenance approaches often involve repairing machines after they break down or maintaining them at fixed time intervals. These approaches can be inefficient.
 
-This project explores **Predictive Maintenance**, an approach that uses machine learning to identify patterns in machine operating conditions and predict potential machine failures.
+This project explores Predictive Maintenance, an approach that uses machine learning to identify patterns in machine operating conditions and predict potential machine failures.
 
 Using the AI4I 2020 Predictive Maintenance Dataset, this project develops classification models to predict machine failure based on operational measurements.
 
@@ -38,7 +38,7 @@ Important measurements include:
 
  Target Variable
 
-The target variable is `Machine failure`.
+The target variable is Machine failure.
 
 - 0 – No machine failure
 - 1 – Machine failure
@@ -97,7 +97,7 @@ Their usefulness was evaluated by comparing model performance with the original 
 
  7. Data Preprocessing
 
-Data preprocessing was implemented using Scikit-learn's `ColumnTransformer` and `Pipeline`.
+Data preprocessing was implemented using Scikit-learn's ColumnTransformer and Pipeline.
 
 The preprocessing included:
 
@@ -168,10 +168,10 @@ Final test results:
 
  Confusion Matrix
 
-```text
+text
 [[1863   69]
  [   8   60]]
-```
+
 
 The model correctly identified 60 out of 68 actual failure cases while missing 8 failures. It also produced 69 false alarms.
 
@@ -204,14 +204,4 @@ The project highlights the importance of handling imbalanced datasets and evalua
 - Scikit-learn
 - Jupyter Notebook
 
- 14. How to Run the Project
-
-1. Install Python and Jupyter Notebook.
-2. Install the required libraries:
-
-   `pip install -r requirements.txt`
-
-3. Place `ai4i2020.csv` in the same folder as the notebook.
-4. Open the notebook using Jupyter Notebook or JupyterLab.
-5. Restart the kernel and run all cells from beginning to end.
 
