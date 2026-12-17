@@ -6,7 +6,7 @@ This project focuses on classifying steel plate defects using Machine Learning t
 ## Dataset
 - Total records: 1,941
 - Input features: 27
-- Target variable: `Defect_Type`
+- Target variable: Defect_Type
 - Defect categories:
   - Bumps
   - Dirtiness
